@@ -1,1 +1,46 @@
-exps
+exp10
+git log --oneline
+git show (git id)
+git show -s --format=fuller (commit id) [only commit info]
+git show --format=(commit id) [display only changes]
+git show --stat (commit id) [verify the commit]
+
+exp7
+git log --oneline
+git tag -a v1.0 (commit id) -m "version 1.0"
+git tag (verify tag created or not)
+git show v1.0 (detaisl of tag)
+git tag -n (only tag info)
+git rev-list -n 1 v1.0
+
+exp8
+git remote add origin (githubrepo url)
+git remote -v
+
+exp9
+make a repo, cd it, init it and shift main
+make file and add commit
+shift to feature and make 2 new commits
+make 3 commits in it features a,b,c
+git checkout main
+git cherry-pick 9commit id0
+
+
+exp11
+creat repo and init ,
+add file add commit 
+do like 3 commits 
+then
+git log --author="shreyash" --since="2026-12-09" --until="2026-12-11"
+git log --author="shreyash" --since="2026-12-09" --until="2026-12-11" --oneline
+git shortlog -sne
+git blame pgm.c
+
+exp12
+select commit id u want to revert
+git revert commit id
+
+
+
+
+
